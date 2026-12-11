@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ssh-mcp": {
+      "type": "http",
+      "url": "http://127.0.0.1:8787/",
+      "headers": { "Authorization": "Bearer 23d995246cfc4eada28b674a4d871d2a" }
+    }
+  }
+}
